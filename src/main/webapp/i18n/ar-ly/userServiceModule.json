@@ -1,0 +1,30 @@
+{
+  "userServiceApp": {
+    "userServiceModule": {
+      "home": {
+        "title": "Modules",
+        "refreshListLabel": "تحديث القائمة",
+        "createLabel": "إنشاء Module جديد",
+        "createOrEditLabel": "إنشاء أو تعديل Module",
+        "search": "البحث عن Module",
+        "notFound": "لم يتم العثور على Modules"
+      },
+      "created": "Module جديد تم إنشاؤه بالمعرف {{ param }}",
+      "updated": "Module تم تحديثه بالمعرف {{ param }}",
+      "deleted": "Module تم حذفه بالمعرف {{ param }}",
+      "delete": {
+        "question": "هل أنت متأكد أنك تريد حذف Module {{ id }}؟"
+      },
+      "detail": {
+        "title": "Module"
+      },
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "deletedAt": "Deleted At",
+      "permissions": "Permissions"
+    }
+  }
+}

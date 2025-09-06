@@ -1,0 +1,7 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    org.fleetmanagement.user.config.\
+    SqlTestContainersSpringContextCustomizerFactory,org.fleetmanagement.user.\
+    config.TestContainersSpringContextCustomizerFactory,org.fleetmanagement.\
+    user.config.RedisTestContainersSpringContextCustomizerFactory,org.\
+    fleetmanagement.user.config.\
+    KafkaTestContainersSpringContextCustomizerFactory

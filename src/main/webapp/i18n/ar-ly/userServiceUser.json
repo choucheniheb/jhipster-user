@@ -1,0 +1,43 @@
+{
+  "userServiceApp": {
+    "userServiceUser": {
+      "home": {
+        "title": "Users",
+        "refreshListLabel": "تحديث القائمة",
+        "createLabel": "إنشاء User جديد",
+        "createOrEditLabel": "إنشاء أو تعديل User",
+        "search": "البحث عن User",
+        "notFound": "لم يتم العثور على Users"
+      },
+      "created": "User جديد تم إنشاؤه بالمعرف {{ param }}",
+      "updated": "User تم تحديثه بالمعرف {{ param }}",
+      "deleted": "User تم حذفه بالمعرف {{ param }}",
+      "delete": {
+        "question": "هل أنت متأكد أنك تريد حذف User {{ id }}؟"
+      },
+      "detail": {
+        "title": "User"
+      },
+      "id": "ID",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "profileImageUrl": "Profile Image Url",
+      "mail": "Mail",
+      "phoneNumber": "Phone Number",
+      "password": "Password",
+      "oldPassword": "Old Password",
+      "lastLoginAt": "Last Login At",
+      "isActive": "Is Active",
+      "isVerified": "Is Verified",
+      "verificationToken": "Verification Token",
+      "resetToken": "Reset Token",
+      "resetTokenExpiry": "Reset Token Expiry",
+      "twoFactorCode": "Two Factor Code",
+      "twoFactorExpiry": "Two Factor Expiry",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "deletedAt": "Deleted At",
+      "roles": "Roles"
+    }
+  }
+}

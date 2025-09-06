@@ -1,0 +1,33 @@
+{
+  "userServiceApp": {
+    "userServiceRole": {
+      "home": {
+        "title": "Roles",
+        "refreshListLabel": "تحديث القائمة",
+        "createLabel": "إنشاء Role جديد",
+        "createOrEditLabel": "إنشاء أو تعديل Role",
+        "search": "البحث عن Role",
+        "notFound": "لم يتم العثور على Roles"
+      },
+      "created": "Role جديد تم إنشاؤه بالمعرف {{ param }}",
+      "updated": "Role تم تحديثه بالمعرف {{ param }}",
+      "deleted": "Role تم حذفه بالمعرف {{ param }}",
+      "delete": {
+        "question": "هل أنت متأكد أنك تريد حذف Role {{ id }}؟"
+      },
+      "detail": {
+        "title": "Role"
+      },
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "isDefault": "Is Default",
+      "level": "Level",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "deletedAt": "Deleted At",
+      "permissions": "Permissions",
+      "users": "Users"
+    }
+  }
+}

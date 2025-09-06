@@ -1,0 +1,43 @@
+{
+  "userServiceApp": {
+    "userServiceUser": {
+      "home": {
+        "title": "Users",
+        "refreshListLabel": "Actualiser la liste",
+        "createLabel": "Créer un nouveau User",
+        "createOrEditLabel": "Créer ou éditer un User",
+        "search": "Recherche pour User",
+        "notFound": "Aucun User trouvé"
+      },
+      "created": "Un nouveau User a été créé avec l'identifiant {{ param }}",
+      "updated": "Le User avec l'identifiant {{ param }} a été mis à jour",
+      "deleted": "Le User avec l'identifiant {{ param }} a été supprimé",
+      "delete": {
+        "question": "Êtes-vous certain de vouloir supprimer le User {{ id }} ?"
+      },
+      "detail": {
+        "title": "User"
+      },
+      "id": "ID",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "profileImageUrl": "Profile Image Url",
+      "mail": "Mail",
+      "phoneNumber": "Phone Number",
+      "password": "Password",
+      "oldPassword": "Old Password",
+      "lastLoginAt": "Last Login At",
+      "isActive": "Is Active",
+      "isVerified": "Is Verified",
+      "verificationToken": "Verification Token",
+      "resetToken": "Reset Token",
+      "resetTokenExpiry": "Reset Token Expiry",
+      "twoFactorCode": "Two Factor Code",
+      "twoFactorExpiry": "Two Factor Expiry",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "deletedAt": "Deleted At",
+      "roles": "Roles"
+    }
+  }
+}
